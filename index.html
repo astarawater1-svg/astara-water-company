@@ -8,11 +8,21 @@
   <meta name="google-site-verification" content="ImKfNSLbfRykWpiCchPCm58l6aBG3p7SIYOh1nnWwEU">
   <title>ASTARA WATER COMPANY | شرکت آستارا واتر</title>
   <style>body {
+  position: relative;
+  background: #f5f7fa;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
   background-image: url("background.png");
-  background-position: center;
-  background-size: cover;
-  background-attachment: fixed;
+  background-position: center center;
+  background-size: contain;
   background-repeat: no-repeat;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: -1;
 }
 
 .stamp-image {
