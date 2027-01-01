@@ -7,7 +7,20 @@
   <meta name="description" content="ASTARA WATER COMPANY — پیمانکاری ساختمان و خدمات تأسیسات لوله‌کشی">
   <meta name="google-site-verification" content="ImKfNSLbfRykWpiCchPCm58l6aBG3p7SIYOh1nnWwEU">
   <title>ASTARA WATER COMPANY | شرکت آستارا واتر</title>
-  <style>
+  <style>body {
+  background-image: url("background.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.stamp-image {
+  width: 180px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
     *{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f4f7fa;color:#172333}
     header{background:#102b3f;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
     .brand{font-size:24px;font-weight:800;letter-spacing:1px}.brand small{display:block;font-size:11px;letter-spacing:3px;color:#9cc8d7;margin-top:5px}
@@ -70,5 +83,8 @@ const lang=document.getElementById("language");
 function setLang(code){const t=words[code];document.documentElement.lang=code;document.documentElement.dir=code==="fa"||code==="ar"||code==="ku"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(t[k])el.textContent=t[k];});}
 lang.addEventListener("change",e=>setLang(e.target.value));document.getElementById("year").textContent=new Date().getFullYear();setLang("fa");
 </script>
+ <div style="text-align:center; padding:30px;">
+  <img src="stamp.png" alt="مهر رسمی ASTARA WATER" class="stamp-image">
+</div>
 </body>
 </html>
