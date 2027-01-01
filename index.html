@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ASTARA WATER COMPANY — پیمانکاری ساختمان و خدمات تأسیسات لوله‌کشی">
+  <meta name="google-site-verification" content="ImKfNSLbfRykWpiCchPCm58l6aBG3p7SIYOh1nnWwEU">
+  <title>ASTARA WATER COMPANY | شرکت آستارا واتر</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f4f7fa;color:#172333}
+    header{background:#102b3f;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+    .brand{font-size:24px;font-weight:800;letter-spacing:1px}.brand small{display:block;font-size:11px;letter-spacing:3px;color:#9cc8d7;margin-top:5px}
+    select{padding:10px;border-radius:8px;border:1px solid #9db3c1;background:white}
+    main{max-width:980px;margin:45px auto;padding:0 18px}
+    .hero{background:linear-gradient(135deg,#12364d,#17627a);color:#fff;padding:55px 35px;border-radius:18px;box-shadow:0 14px 35px #102b3f22}
+    h1{font-size:clamp(28px,5vw,46px);margin:0 0 15px}.hero p{font-size:18px;line-height:1.9;max-width:700px;color:#e3f1f5}
+    .tag{display:inline-block;background:#d4a94c;color:#142c3b;padding:8px 14px;border-radius:30px;font-weight:bold;font-size:13px}
+    section{background:white;margin-top:22px;padding:28px;border-radius:15px;box-shadow:0 5px 20px #18364a0c}
+    h2{margin-top:0;color:#12364d}.services{display:flex;flex-wrap:wrap;gap:10px}.services span{background:#eaf2f6;padding:11px 15px;border-radius:9px}
+    .contact p{line-height:2;margin:7px 0;overflow-wrap:anywhere}.contact a{color:#12627c;text-decoration:none;font-weight:bold}
+    footer{text-align:center;color:#71808c;padding:28px 12px;font-size:13px}
+    @media(max-width:600px){header{padding:18px}.hero{padding:35px 22px}section{padding:22px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">ASTARA WATER COMPANY<small>CONSTRUCTION &amp; PLUMBING</small></div>
+  <select id="language" aria-label="Language">
+    <option value="fa">فارسی</option><option value="en">English</option>
+    <option value="ku">کوردی</option><option value="ar">العربية</option><option value="tr">Türkçe</option>
+  </select>
+</header>
+<main>
+  <div class="hero">
+    <span class="tag" data-i="tag">پیمانکاری و تأسیسات</span>
+    <h1 data-i="title">شرکت آستارا واتر</h1>
+    <p data-i="intro">ارائه خدمات پیمانکاری ساختمان و اجرای تأسیسات لوله‌کشی با تمرکز بر کیفیت، دقت و اجرای اصولی.</p>
+  </div>
+  <section>
+    <h2 data-i="aboutTitle">درباره ما</h2>
+    <p data-i="about">ASTARA WATER در زمینه پیمانکاری ساختمان و نصب و اجرای سیستم‌های لوله‌کشی فعالیت می‌کند.</p>
+  </section>
+  <section>
+    <h2 data-i="servicesTitle">خدمات ما</h2>
+    <div class="services">
+      <span> PVC</span><span>PPR</span><span>UPVC</span><span>CPVC</span><span>PE</span>
+      <span data-i="building">پیمانکاری ساختمان</span><span data-i="installation">نصب و اجرای تأسیسات</span>
+    </div>
+  </section>
+  <section class="contact">
+    <h2 data-i="contactTitle">راه‌های ارتباطی</h2>
+    <p><strong data-i="manager">مدیریت:</strong> یوسف عزیزی حویق</p>
+    <p><strong>Email:</strong> <a href="mailto:astarawater1@gmail.com">astarawater1@gmail.com</a></p>
+    <p><strong data-i="iraq">عراق / WhatsApp:</strong> <a href="https://wa.me/9647512245704">07512245704</a></p>
+    <p><strong data-i="iran">ایران:</strong> <a href="tel:+989924651645">09924651645</a></p>
+    <p><strong data-i="addressLabel">نشانی:</strong> <span data-i="address">ایران، گیلان، آستارا، خیابان ملت، پلاک ۳۲</span></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> ASTARA WATER COMPANY</footer>
+<script>
+const words={
+fa:{tag:"پیمانکاری و تأسیسات",title:"شرکت آستارا واتر",intro:"ارائه خدمات پیمانکاری ساختمان و اجرای تأسیسات لوله‌کشی با تمرکز بر کیفیت، دقت و اجرای اصولی.",aboutTitle:"درباره ما",about:"ASTARA WATER در زمینه پیمانکاری ساختمان و نصب و اجرای سیستم‌های لوله‌کشی فعالیت می‌کند.",servicesTitle:"خدمات ما",building:"پیمانکاری ساختمان",installation:"نصب و اجرای تأسیسات",contactTitle:"راه‌های ارتباطی",manager:"مدیریت:",iraq:"عراق / WhatsApp:",iran:"ایران:",addressLabel:"نشانی:",address:"ایران، گیلان، آستارا، خیابان ملت، پلاک ۳۲"},
+en:{tag:"CONTRACTING & INSTALLATIONS",title:"ASTARA WATER COMPANY",intro:"Building contracting and professional plumbing installation services, focused on quality, precision and reliable work.",aboutTitle:"About Us",about:"ASTARA WATER provides building contracting and plumbing system installation services.",servicesTitle:"Our Services",building:"Building Contracting",installation:"Plumbing Installations",contactTitle:"Contact",manager:"Management:",iraq:"Iraq / WhatsApp:",iran:"Iran:",addressLabel:"Address:",address:"No. 32, Mellat Street, Astara, Gilan, Iran"},
+ku:{tag:"گرێبەست و دامەزراندن",title:"کۆمپانیای ASTARA WATER",intro:"خزمەتگوزاری گرێبەستی بیناسازی و دامەزراندنی سیستەمی بۆڕی بە کوالێتی و وردبینی.",aboutTitle:"دەربارەی ئێمە",about:"ASTARA WATER لە بواری گرێبەستی بیناسازی و دامەزراندنی سیستەمی بۆڕی کار دەکات.",servicesTitle:"خزمەتگوزارییەکانمان",building:"گرێبەستی بیناسازی",installation:"دامەزراندنی تەأسیسات",contactTitle:"پەیوەندی",manager:"بەڕێوەبەر:",iraq:"عێراق / واتساپ:",iran:"ئێران:",addressLabel:"ناونیشان:",address:"ئێران، گیلان، ئاستارا، شەقامی مێللەت، ژمارە ٣٢"},
+ar:{tag:"المقاولات والتمديدات",title:"شركة ASTARA WATER",intro:"خدمات مقاولات البناء وتنفيذ وتركيب أنظمة الأنابيب، مع التركيز على الجودة والدقة.",aboutTitle:"من نحن",about:"تعمل ASTARA WATER في مجال مقاولات البناء وتركيب وتنفيذ أنظمة配 الأنابيب.",servicesTitle:"خدماتنا",building:"مقاولات البناء",installation:"تركيب التمديدات",contactTitle:"اتصل بنا",manager:"الإدارة:",iraq:"العراق / واتساب:",iran:"إيران:",addressLabel:"العنوان:",address:"إيران، محافظة جيلان، آستارا، شارع ملت، رقم ٣٢"},
+tr:{tag:"İNŞAAT VE TESİSAT",title:"ASTARA WATER ŞİRKETİ",intro:"Kalite ve titizliğe odaklanan bina taahhüt ve profesyonel boru tesisatı hizmetleri.",aboutTitle:"Hakkımızda",about:"ASTARA WATER, bina taahhüdü ve boru tesisatı kurulumu alanlarında hizmet verir.",servicesTitle:"Hizmetlerimiz",building:"Bina Taahhüdü",installation:"Tesisat Kurulumu",contactTitle:"İletişim",manager:"Yönetim:",iraq:"Irak / WhatsApp:",iran:"İran:",addressLabel:"Adres:",address:"Mellat Caddesi No: 32, Astara, Gilan, İran"}
+};
+const lang=document.getElementById("language");
+function setLang(code){const t=words[code];document.documentElement.lang=code;document.documentElement.dir=code==="fa"||code==="ar"||code==="ku"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(t[k])el.textContent=t[k];});}
+lang.addEventListener("change",e=>setLang(e.target.value));document.getElementById("year").textContent=new Date().getFullYear();setLang("fa");
+</script>
+</body>
+</html>
